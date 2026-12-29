@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+ots-venv/
+# Downloaded chain artefacts are data, not code — keep them out of git.
+*.ots
+*.manifest.sha256
+leaves*.txt
+events.jsonl
